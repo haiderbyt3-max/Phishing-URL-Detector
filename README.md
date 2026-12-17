@@ -74,7 +74,7 @@ Phishing-URL-Detector/
 
 ### 1. Clone Repository
 
-git clone https://github.com/YOUR-USERNAME/Phishing-URL-Detector.git
+https://github.com/haiderbyt3-max/Phishing-URL-Detector
 
 ### 2. Open Project Directory
 
